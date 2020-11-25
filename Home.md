@@ -1,2 +1,2 @@
 Welcome to the Hello_world wiki!
-Hello world app wiyh Qt.
+Hello world app with Qt.
